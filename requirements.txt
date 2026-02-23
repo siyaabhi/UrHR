@@ -1,0 +1,11 @@
+streamlit
+pandas
+PyPDF2
+opencv-python
+numpy
+spacy
+pyttsx3
+SpeechRecognition
+pyaudio
+streamlit-webrtc
+av
